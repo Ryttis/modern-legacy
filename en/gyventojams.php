@@ -84,6 +84,7 @@
             </div>
         </div>
         <p class="kulturos-registras">The Register of Cultural Property: <a class="btn-reverse-dark" href="#">Visit</a></p>
+        <p class="kulturos-registras">2026 Modernist Kaunas brochure: <a class="btn-reverse-dark" href="/EN.pdf">Open PDF</a></p>
     </div>
 </div>
 

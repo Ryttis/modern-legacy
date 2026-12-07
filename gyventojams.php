@@ -82,6 +82,7 @@
             </div>
         </div>
         <p class="kulturos-registras">Kultūros vertybių registras: <a class="btn-reverse-dark" href="#">Apsilankyti</a></p>
+        <p class="kulturos-registras">2026 m. Modernistinio Kauno brošiūra: <a class="btn-reverse-dark" href="/LT.pdf">Atverti PDF</a></p>
     </div>
 </div>
 
