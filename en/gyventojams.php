@@ -7,6 +7,13 @@
     </div>
 </div>
 
+<div class="ehl-yellow-label">
+    <div>
+        <span>Modernism at a glance:</span>
+        <a class="btn-ehl" href="/EN.pdf" download>DOWNLOAD</a>
+    </div>
+</div>
+
 <div class="info-cards">
     <div class="container">
         <h2>What types of cultural heritage restoration works can I receive funding for?</h2>
@@ -84,7 +91,6 @@
             </div>
         </div>
         <p class="kulturos-registras">The Register of Cultural Property: <a class="btn-reverse-dark" href="#">Visit</a></p>
-        <p class="kulturos-registras">2026 Modernist Kaunas brochure: <a class="btn-reverse-dark" href="/EN.pdf">Open PDF</a></p>
     </div>
 </div>
 

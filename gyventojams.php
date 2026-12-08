@@ -6,6 +6,13 @@
     </div>
 </div>
 
+<div class="ehl-yellow-label">
+    <div>
+        <span>Modernizmas trumpai:</span>
+        <a class="btn-ehl" href="/LT.pdf" download>ATSISIŲSTI</a>
+    </div>
+</div>
+
 <div class="info-cards">
     <div class="container">
         <h2>Kokiems kultūros paveldo tvarkybos darbams galiu gauti paramą?</h2>
@@ -82,7 +89,6 @@
             </div>
         </div>
         <p class="kulturos-registras">Kultūros vertybių registras: <a class="btn-reverse-dark" href="#">Apsilankyti</a></p>
-        <p class="kulturos-registras">2026 m. Modernistinio Kauno brošiūra: <a class="btn-reverse-dark" href="/LT.pdf">Atverti PDF</a></p>
     </div>
 </div>
 
